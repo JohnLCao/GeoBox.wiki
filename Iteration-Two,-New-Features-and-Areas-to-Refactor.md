@@ -4,6 +4,6 @@
 
 # Areas to Refactor
 * Google cloud storage rather than on our own server
-* User curr_location is in a gloabal variable right now, asking for race conditions
+* User curr_location is in a global variable right now, asking for race conditions
 
 
