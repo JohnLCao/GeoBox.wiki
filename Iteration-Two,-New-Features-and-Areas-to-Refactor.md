@@ -6,5 +6,6 @@
 * Google cloud storage rather than on our own server
 * User curr_location is in a global variable right now, asking for race conditions
 * custom markers are kind of hacked together right now.
+* App is not great on mobile
 
 
