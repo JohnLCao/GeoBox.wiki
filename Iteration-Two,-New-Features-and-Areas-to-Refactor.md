@@ -2,7 +2,7 @@
 * Rooms
 * Display user radius on map
 
-# Areas to Refactor
+# Areas to Refactor + Bugs
 * Google cloud storage rather than on our own server
 * User curr_location is in a global variable right now, asking for race conditions
 * custom markers are kind of hacked together right now.
