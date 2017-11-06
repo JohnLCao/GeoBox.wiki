@@ -13,4 +13,5 @@
 * custom markers are kind of hacked together right now.
 * ~App is not great on mobile~
 * mutual radius calculations - make better
+* properly handle guest user's location, file fetching. 
 
