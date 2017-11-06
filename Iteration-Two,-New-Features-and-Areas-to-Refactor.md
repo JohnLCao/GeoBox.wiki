@@ -3,6 +3,7 @@
 * Display user radius on map
 * User profile in sidebar
 * Display timing information, user information in sidebar items
+* Update user current location on an interval basis / more frequently
 
 # Areas to Refactor + Bugs
 * Google cloud storage rather than on our own server
