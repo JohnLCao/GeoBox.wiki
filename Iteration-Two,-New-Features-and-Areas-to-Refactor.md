@@ -5,6 +5,7 @@
 * Display timing information, user information in sidebar items
 * Update user current location on an interval basis / more frequently
 * mutual radius - determined by user input
+* clicking on file icon on the map should do some action (download, or open list view and highlight the file, or something else)
 
 # Areas to Refactor + Bugs
 * Night mode styles change for sidebar and header
