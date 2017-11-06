@@ -4,6 +4,7 @@
 * User profile in sidebar
 * Display timing information, user information in sidebar items
 * Update user current location on an interval basis / more frequently
+* mutual radius - determined by user input
 
 # Areas to Refactor + Bugs
 * Night mode styles change for sidebar and header
@@ -11,5 +12,5 @@
 * User curr_location is in a global variable right now, asking for race conditions
 * custom markers are kind of hacked together right now.
 * ~App is not great on mobile~
-
+* mutual radius calculations - make better
 
