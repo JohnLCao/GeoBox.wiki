@@ -15,4 +15,5 @@
 * ~App is not great on mobile~
 * mutual radius calculations - make better
 * properly handle guest user's location, file fetching. 
+* Moving away from Gmaps4Rails to javascript API (https://developers.google.com/maps/documentation/javascript/)
 
