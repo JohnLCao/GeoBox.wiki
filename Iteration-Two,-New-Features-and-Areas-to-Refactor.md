@@ -17,4 +17,4 @@
 * properly handle guest user's location, file fetching. 
 * Moving away from Gmaps4Rails to javascript API (https://developers.google.com/maps/documentation/javascript/)
 * cross browser support - currently things work on chrome, but various bugs on other browsers (ie. firefox)
-
+* allow users to upload files with the same name
