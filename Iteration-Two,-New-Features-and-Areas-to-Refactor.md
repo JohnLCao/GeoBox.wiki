@@ -18,3 +18,7 @@
 * Moving away from Gmaps4Rails to javascript API (https://developers.google.com/maps/documentation/javascript/) ISSUE MADE
 * cross browser support - currently things work on chrome, but various bugs on other browsers (ie. firefox)
 * allow users to upload files with the same name 
+
+# Ideas: 
+* in settings on sidebar - set user radius, set auto update location, set auto update location time interval
+* change user marker rather than removing old marker and creating new one, create/remove for file markers.
