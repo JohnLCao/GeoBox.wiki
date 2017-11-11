@@ -7,16 +7,18 @@
 * mutual radius - determined by user input
 * clicking on file icon on the map should do some action (download, or open list view and highlight the file, or something else)
 * guest detection - guest specific "options"
+* Add expiration for documents
+* Index documents based on latitude, longitude (?)
 
 # Areas to Refactor + Bugs
 * Night mode styles change for sidebar and header
-* **_Google cloud storage rather than on our own server_** ISSUE MADE
-* User curr_location is in a global variable right now, asking for race conditions ISSUE MADE
-* custom markers are kind of hacked together right now. 
+* ~**_Google cloud storage rather than on our own server_** ISSUE MADE~
+* ~User curr_location is in a global variable right now, asking for race conditions ISSUE MADE~
+* ~custom markers are kind of hacked together right now.~
 * ~App is not great on mobile~
-* mutual radius calculations - make better ISSUE MADE
-* properly handle guest user's location, file fetching. ISSUE MADE
-* Moving away from Gmaps4Rails to javascript API (https://developers.google.com/maps/documentation/javascript/) ISSUE MADE
+* ~mutual radius calculations - make better ISSUE MADE~
+* ~properly handle guest user's location, file fetching. ISSUE MADE~
+* ~Moving away from Gmaps4Rails to javascript API (https://developers.google.com/maps/documentation/javascript/) ISSUE MADE~
 * cross browser support - currently things work on chrome, but various bugs on other browsers (ie. firefox)
 * allow users to upload files with the same name 
 
