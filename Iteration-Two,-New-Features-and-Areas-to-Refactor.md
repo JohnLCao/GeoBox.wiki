@@ -11,7 +11,6 @@
 * Index documents based on latitude, longitude (?)
 
 # Areas to Refactor + Bugs
-* Night mode styles change for sidebar and header
 * ~**_Google cloud storage rather than on our own server_** ISSUE MADE~
 * ~User curr_location is in a global variable right now, asking for race conditions ISSUE MADE~
 * ~custom markers are kind of hacked together right now.~
@@ -23,5 +22,6 @@
 * allow users to upload files with the same name 
 
 # Ideas: 
+* Night mode styles change for sidebar and header
 * in settings on sidebar - set user radius, set auto update location, set auto update location time interval
 * change user marker rather than removing old marker and creating new one, create/remove for file markers.
