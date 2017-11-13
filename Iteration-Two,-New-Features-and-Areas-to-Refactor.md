@@ -9,6 +9,7 @@
 * guest detection - guest specific "options"
 * Add expiration for documents
 * Index documents based on latitude, longitude (?)
+* root to map as guest user instead of login page, when guest tries to upload, take to login/signup
 
 # Areas to Refactor + Bugs
 * ~**_Google cloud storage rather than on our own server_** ISSUE MADE~
