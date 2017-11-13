@@ -2,7 +2,7 @@
 * Rooms
 * Display user radius on map
 * User profile in sidebar
-* Display timing information, user information in sidebar items
+* ~Display timing information, user information in sidebar items~
 * Update user current location on an interval basis / more frequently
 * mutual radius - determined by user input
 * clicking on file icon on the map should do some action (download, or open list view and highlight the file, or something else)
@@ -10,7 +10,7 @@
 * Add expiration for documents
 * Index documents based on latitude, longitude (?)
 * root to map as guest user instead of login page, when guest tries to upload, take to login/signup
-
+* setting panel in sidebar - secret key for rooms?
 # Areas to Refactor + Bugs
 * ~**_Google cloud storage rather than on our own server_** ISSUE MADE~
 * ~User curr_location is in a global variable right now, asking for race conditions ISSUE MADE~
