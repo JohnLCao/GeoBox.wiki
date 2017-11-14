@@ -21,7 +21,7 @@
 * ~properly handle guest user's location, file fetching. ISSUE MADE~
 * ~Moving away from Gmaps4Rails to javascript API (https://developers.google.com/maps/documentation/javascript/) ISSUE MADE~
 * cross browser support - currently things work on chrome, but various bugs on other browsers (ie. firefox) #iter2
-* allow users to upload files with the same name #iter2
+* ~allow users to upload files with the same name #iter2~
 
 # Ideas: 
 * Night mode styles change for sidebar and header
