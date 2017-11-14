@@ -1,5 +1,5 @@
 # New Features
-* Private Rooms Sort by hashtags
+* Private Rooms files only available to selected users
 * Rooms(sort of) Sort by hashtags(hashtag filtering to get files in that location only user need)
 * Display user radius on map
 * User profile in sidebar
