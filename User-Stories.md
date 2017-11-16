@@ -2,5 +2,9 @@ User A just meet User B. User B would like to share some specifications for user
 
 As a GUEST USER:
 
+User A can open Geobox, and retrieves the file, displayed on map, shared at this location, uploaded by User B. 
 
-User B can open Geobox, and retrieves the file, displayed on map, shared at this location, by User B. The file is visible on the map and can be downloaded in the list view.   
+As a Logged-in USER:
+
+User B can open Geobox, and share their file to this location.
+  
