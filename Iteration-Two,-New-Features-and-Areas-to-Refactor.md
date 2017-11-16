@@ -1,6 +1,7 @@
 # New Features
 * Private Rooms files only available to selected users
-* Rooms(sort of) Sort by hashtags(hashtag filtering to get files in that location only user need)
+* Hashtag file search(hashtag filtering to get only files user need)
+* text sharing(similar to group chat at the user given location)
 * ~Display user radius on map #iter2~
 * User profile in sidebar #iter2
 * ~Display timing information, user information in sidebar items #iter2~
