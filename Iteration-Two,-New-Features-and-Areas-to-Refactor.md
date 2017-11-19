@@ -1,7 +1,12 @@
 # New Features
+
+* ~#iter3 discussion~
 * Private Rooms files only available to selected users
-* Hashtag file search(hashtag filtering to get only files user need)
-* text sharing(similar to group chat at the user given location)
+* Hashtag file search
+* Reverse geocoding to remote places to download files
+* geolocation chat
+
+
 * ~Display user radius on map #iter2~
 * User profile in sidebar #iter2
 * ~Display timing information, user information in sidebar items #iter2~
