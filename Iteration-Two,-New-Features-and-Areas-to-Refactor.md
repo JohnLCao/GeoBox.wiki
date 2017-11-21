@@ -8,7 +8,7 @@
 
 
 * ~Display user radius on map #iter2~
-* User profile in sidebar #iter2
+* ~User profile in sidebar #iter2~
 * ~Display timing information, user information in sidebar items #iter2~
 * ~Update user current location on an interval basis / more frequently~
 * mutual radius - determined by user input
