@@ -3,6 +3,7 @@
 * ~#iter3 discussion~
 * Private Rooms files only available to selected users
 * Hashtag file search
+  * or just regular file search
 * Reverse geocoding to remote places to download files
 * geolocation chat
 
