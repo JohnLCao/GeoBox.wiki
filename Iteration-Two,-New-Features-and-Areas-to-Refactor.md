@@ -6,6 +6,7 @@
   * or just regular file search
 * Reverse geocoding to remote places to download files
 * geolocation chat
+* book - collection of files. Locked with optional secret key
 
 
 * ~Display user radius on map #iter2~
