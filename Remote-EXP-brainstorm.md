@@ -1,3 +1,7 @@
+Look at: 
+https://github.com/alexreisner/geocoder
+http://www.rubygeocoder.com/
+
 Different classes of users
 * A user can potentially be upgraded to a different class if his uploads are liked / upvoted by x amount. 
 * For eg) 
