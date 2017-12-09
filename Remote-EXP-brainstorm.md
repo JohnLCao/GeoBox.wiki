@@ -13,3 +13,5 @@ Different classes of users
 Gamified this feature and this app
 * we can potentially add new user classes, who have different abilities. 
 * potentially add new actions for fly and super fly users. 
+
+Perhaps easier to handle geocoding on the client(js) side, rather than the server (rails) side
