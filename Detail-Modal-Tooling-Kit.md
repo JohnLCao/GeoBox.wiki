@@ -5,3 +5,22 @@ From Sidebar controller,
 $rootScope.$broadcast("detail_doc_view:ready", {doc: doc});
 
 This will broadcast to scope that detail doc view is ready.
+
+### In modal controller
+
+    $scope.$on('detail_doc_view:ready', function(event, data){
+        showDoc(data.doc);
+    });
+
+handles how the modal is shown.
+
+###In func showDoc
+
+$("#docModal").modal("show");
+
+###In modal html
+
+id == 'docModal' 
+
+modal body : object data="{{$ctrl.detailDoc.download_url}}" width="100%" height="100%" 
+
