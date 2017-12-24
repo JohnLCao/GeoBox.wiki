@@ -14,13 +14,20 @@ This will broadcast to scope that detail doc view is ready.
 
 handles how the modal is shown.
 
-###In func showDoc
+### In func showDoc
 
-$("#docModal").modal("show");
+    $("#docModal").modal("show");
 
-###In modal html
+### In modal html
 
 id == 'docModal' 
 
 modal body : object data="{{$ctrl.detailDoc.download_url}}" width="100%" height="100%" 
 
+### handle detail modal in book
+
+in modal.html
+
+   a ng-repeat="doc in $ctrl.fuzzySearchResult" ng-click="$ctrl.openDoc(doc)"
+
+openDoc(doc) will do same as before
