@@ -26,7 +26,7 @@ in index.html
 
 ### in chatroom.html
 
-   <%= render "chatroom/messages/chatroom"
+   <%= show_communications(@messages).html_safe %>
 
 What is the meaning of this?
  
