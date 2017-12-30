@@ -1,12 +1,12 @@
-fuzzySearchResult_chatroom
+### fuzzySearchResult_chatroom
 
-ctrl.openRoom(room)
+### ctrl.openRoom(room)
 
 $ctrl.openRoom = function(room){
 		$rootScope.$broadcast("chatroom:ready", {room: room});
 	}
 
-Detail Modal
+## Detail Modal
 object data="{{$ctrl.baseUrl}}/messages"
 
 $ctrl.baseUrl = UserService.baseUrl;
@@ -15,15 +15,16 @@ in routes
 
 resources :messages, module: 'chatroom'
 
-# GET /messages
+GET /messages
 		def index
 			@messages = Message.all
 		end
 
 in index.html
+
   <%= render "chatroom/messages/chatroom" 
 
-in chatroom.html
+### in chatroom.html
 
    <%= render "chatroom/messages/chatroom"
 
