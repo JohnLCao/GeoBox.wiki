@@ -42,7 +42,7 @@ say card-body
 
   #{sanitize(msg.try(:html_content), tags: %w(br img span p i b a), attributes: %w(id class style src))}
 
-jquery id selection
+###jquery id selection
 
    https://www.w3schools.com/jquery/sel_id.asp
 
