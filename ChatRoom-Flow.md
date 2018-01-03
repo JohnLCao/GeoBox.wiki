@@ -1,3 +1,7 @@
+local Thin server
+
+   bundle exec rackup private_pub.ru -s thin -E production
+
 ### fuzzySearchResult_chatroom
 
 ### ctrl.openRoom(room)
@@ -28,5 +32,12 @@ in index.html
 
    <%= show_communications(@messages).html_safe %>
 
-What is the meaning of this?
- 
+messagehelper.rb
+
+   def show_communications(msgs=nil)
+
+ div class= container
+
+say card-body
+
+  #{sanitize(msg.try(:html_content), tags: %w(br img span p i b a), attributes: %w(id class style src))}
