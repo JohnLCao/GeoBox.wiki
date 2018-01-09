@@ -47,3 +47,15 @@ say card-body
    https://www.w3schools.com/jquery/sel_id.asp
 
    $("#intro")
+
+### scroll to the bottom
+        the following are equilvant statements
+        $("html, body").animate({scrollTop: $("#chat")[0].scrollHeight}, "slow");
+	$("html").animate({scrollTop: $("#chat")[0].scrollHeight}, "slow");
+	
+        no animation
+        $("html, body").scrollTop($("#chat")[0].scrollHeight);
+	$("html").scrollTop($("#chat")[0].scrollHeight);
+
+	# body does not scroll
+	$("body").scrollTop($("#chat")[0].scrollHeight);
